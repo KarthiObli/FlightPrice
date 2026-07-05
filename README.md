@@ -65,9 +65,3 @@ The model achieves excellent prediction accuracy while maintaining good generali
 - Business class is the most influential feature for predicting ticket prices.
 - Flight duration also contributes significantly.
 - Outlier removal and preprocessing improved model performance.
-
-## 📧 Author
-
-**Karthi Obli**
-
-If you found this project useful, feel free to ⭐ the repository.
